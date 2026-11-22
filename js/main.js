@@ -6,11 +6,12 @@ const events = {
     
  
    
-    "2026-10-19": [{ title: "Click to view", image: "images/Oct19-25.jpg"}],
+   
     "2026-10-26": [{ title: "Click to view", image: "images/Oct26-Nov1.jpg"}],
      "2026-11-02": [{ title: "Click to view", image: "images/Nov2-8.jpg"}],
       "2026-11-09": [{ title: "Click to view", image: "images/Nov9-15.jpg"}],
-       "2026-11-16": [{ title: "Click to view", image: "images/cuircit-assembly.jpg"}],
+       "2026-11-16": [{ title: "Click to view", image: "images/assembly.png"}],
+         "2026-11-23": [{ title: "Click to view", image: "images/Nov23-29.jpg"}],
 };
 
 // --- SAFARI SAFE DATE HELPERS ---
@@ -177,6 +178,6 @@ function toggleMenu() {
 
 // --- INITIALIZE WHEN DOM READY ---
 window.addEventListener('DOMContentLoaded', () => {
-  generateWeeks(safeDate("2026-10-19"), 5);
+  generateWeeks(safeDate("2026-10-26"), 5);
   scrollToCurrentWeek();
 });
